@@ -1,0 +1,422 @@
+/* ── Book page root ── */
+.book-page {
+    min-height: 100vh;
+    background: linear-gradient(160deg, #1a0a2e 0%, #2d1250 40%, #16082a 100%);
+    color: #e0d6f0;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    padding: 40px 60px;
+}
+
+.book-loading {
+    text-align: center;
+    color: #7a6a9a;
+    font-style: italic;
+    padding: 80px 0;
+}
+
+/* ── Back link ── */
+.book-back {
+    display: inline-block;
+    color: #c8f7c5;
+    text-decoration: none;
+    font-size: 0.95rem;
+    font-weight: 600;
+    margin-bottom: 32px;
+    transition: opacity 0.2s;
+}
+
+.book-back:hover {
+    opacity: 0.75;
+}
+
+/* ── Two-column layout ── */
+.book-layout {
+    display: flex;
+    gap: 60px;
+    align-items: flex-start;
+}
+
+/* ── Left: Book info ── */
+.book-detail-info {
+    flex: 1;
+    max-width: 400px;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    padding: 36px 32px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.book-detail-cover {
+    width: 180px;
+    height: 250px;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #3a1c6e, #6b3fa0);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+    box-sizing: border-box;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+    margin-bottom: 24px;
+}
+
+.book-detail-cover-title {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #e8e0f4;
+    text-align: center;
+    word-wrap: break-word;
+}
+
+.book-detail-title {
+    font-family: "Georgia", "Times New Roman", serif;
+    font-size: 1.8rem;
+    color: #c8f7c5;
+    margin: 0 0 12px;
+    text-align: center;
+}
+
+.book-detail-authors {
+    font-size: 0.95rem;
+    color: #d4cce8;
+    margin: 0 0 8px;
+    text-align: center;
+}
+
+.book-author-link {
+    color: #c8f7c5;
+    text-decoration: none;
+    transition: opacity 0.2s;
+}
+
+.book-author-link:hover {
+    opacity: 0.75;
+    text-decoration: underline;
+}
+
+.book-detail-date {
+    font-size: 0.9rem;
+    color: #a89bc4;
+    margin: 0;
+}
+
+/* ── Status buttons ── */
+.book-status-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+    margin-top: 20px;
+}
+
+.book-status-btn {
+    width: 100%;
+    padding: 10px 0;
+    background: transparent;
+    color: #d4cce8;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s, border-color 0.2s;
+}
+
+.book-status-btn:hover {
+    background: rgba(255, 255, 255, 0.1);
+    color: #c8f7c5;
+}
+
+.book-status-btn.active {
+    background: #2e7d32;
+    color: #fff;
+    border-color: #2e7d32;
+}
+
+/* ── More info button ── */
+.book-more-info-btn {
+    display: block;
+    width: 100%;
+    padding: 10px 0;
+    margin-top: 12px;
+    background: transparent;
+    color: #c8f7c5;
+    border: 1px solid #c8f7c5;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s;
+}
+
+.book-more-info-btn:hover {
+    background: rgba(200, 247, 197, 0.12);
+}
+
+/* ── More info page ── */
+.more-info-section {
+    flex: 1;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    padding: 36px 32px;
+}
+
+.more-info-heading {
+    font-family: "Georgia", "Times New Roman", serif;
+    font-size: 1.4rem;
+    color: #c8f7c5;
+    margin: 0 0 24px;
+}
+
+.more-info-field {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 16px;
+}
+
+.more-info-label {
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: #a89bc4;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 4px;
+}
+
+.more-info-value {
+    font-size: 1rem;
+    color: #e0d6f0;
+}
+
+.more-info-block {
+    margin-bottom: 20px;
+}
+
+.more-info-text {
+    font-size: 0.92rem;
+    color: #d4cce8;
+    line-height: 1.7;
+    margin: 4px 0 0;
+}
+
+.more-info-links {
+    list-style: none;
+    padding: 0;
+    margin: 4px 0 0;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.more-info-link {
+    color: #c8f7c5;
+    text-decoration: none;
+    font-size: 0.92rem;
+    transition: opacity 0.2s;
+}
+
+.more-info-link:hover {
+    opacity: 0.75;
+    text-decoration: underline;
+}
+
+.more-info-author-photo-wrap {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.more-info-author-photo {
+    width: 160px;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+}
+
+/* ── Right: Reviews list ── */
+.book-reviews {
+    flex: 2;
+}
+
+.book-reviews-title {
+    font-size: 1.5rem;
+    color: #d4cce8;
+    margin: 0 0 24px;
+}
+
+.book-reviews-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.book-review-card {
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    padding: 20px 24px;
+}
+
+.book-review-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.book-review-author {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #c8f7c5;
+}
+
+.book-review-stars {
+    font-size: 1rem;
+    color: #f5c518;
+    letter-spacing: 2px;
+}
+
+.book-review-title {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #e0d6f0;
+    margin: 0 0 6px;
+}
+
+.book-review-content {
+    font-size: 0.9rem;
+    color: #d4cce8;
+    line-height: 1.6;
+    margin: 0 0 10px;
+}
+
+.book-review-date {
+    font-size: 0.78rem;
+    color: #a89bc4;
+    margin: 0;
+}
+
+.book-no-reviews {
+    color: #7a6a9a;
+    font-style: italic;
+}
+
+/* ── Review form ── */
+.book-review-form {
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    padding: 24px;
+    margin-bottom: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.book-review-form-title {
+    font-size: 1.1rem;
+    color: #d4cce8;
+    margin: 0;
+}
+
+.book-review-form-input {
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 8px;
+    padding: 10px 14px;
+    color: #e0d6f0;
+    font-size: 0.95rem;
+    outline: none;
+}
+
+.book-review-form-input::placeholder {
+    color: #7a6a9a;
+}
+
+.book-review-form-textarea {
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 8px;
+    padding: 10px 14px;
+    color: #e0d6f0;
+    font-size: 0.95rem;
+    outline: none;
+    min-height: 80px;
+    resize: vertical;
+    font-family: inherit;
+}
+
+.book-review-form-textarea::placeholder {
+    color: #7a6a9a;
+}
+
+.book-review-form-rating {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.book-review-form-label {
+    font-size: 0.9rem;
+    color: #d4cce8;
+}
+
+.book-review-form-stars {
+    display: flex;
+    gap: 4px;
+}
+
+.book-review-star {
+    font-size: 1.4rem;
+    cursor: pointer;
+    color: #7a6a9a;
+    transition: color 0.15s;
+}
+
+.book-review-star.active {
+    color: #f5c518;
+}
+
+.book-review-form-submit {
+    align-self: flex-start;
+    padding: 10px 28px;
+    background: #2e7d32;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+.book-review-form-submit:hover {
+    opacity: 0.85;
+}
+
+.book-review-form-submit:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* ── Responsive ── */
+@media (max-width: 768px) {
+    .book-page {
+        padding: 24px 20px;
+    }
+
+    .book-layout {
+        flex-direction: column;
+        gap: 32px;
+    }
+
+    .book-detail-info {
+        max-width: 100%;
+    }
+}

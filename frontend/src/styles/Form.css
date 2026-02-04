@@ -1,0 +1,208 @@
+/* ── Full-page wrapper ── */
+.form-page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(160deg, #1a0a2e 0%, #2d1250 40%, #16082a 100%);
+    padding: 20px;
+}
+
+/* ── Branding ── */
+.form-branding {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.form-logo {
+    font-family: "Georgia", "Times New Roman", serif;
+    font-style: italic;
+    font-size: 3rem;
+    color: #c8f7c5;
+    text-decoration: none;
+    transition: opacity 0.2s;
+}
+
+.form-logo:hover {
+    opacity: 0.85;
+}
+
+.form-tagline {
+    font-size: 1.2rem;
+    color: #d4cce8;
+    margin: 8px 0 2px;
+}
+
+.form-subtitle {
+    font-size: 1rem;
+    color: #a89bc4;
+    font-style: italic;
+    margin: 0;
+}
+
+/* ── Card ── */
+.form-container {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 420px;
+    padding: 40px 36px;
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+}
+
+/* ── Title ── */
+.form-title {
+    font-family: "Georgia", "Times New Roman", serif;
+    font-style: italic;
+    font-size: 2rem;
+    color: #d4cce8;
+    text-align: center;
+    margin: 0 0 28px;
+}
+
+/* ── Field group ── */
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-label {
+    display: block;
+    font-size: 0.9rem;
+    color: #c0b6d4;
+    margin-bottom: 8px;
+}
+
+.label-icon {
+    margin-right: 4px;
+}
+
+.label-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.label-row .form-label {
+    margin-bottom: 0;
+}
+
+/* ── Input ── */
+.input-wrapper {
+    display: flex;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 8px;
+    padding: 0 14px;
+}
+
+.input-icon {
+    color: #8a7aaa;
+    font-size: 1rem;
+    margin-right: 10px;
+    flex-shrink: 0;
+}
+
+.form-input {
+    flex: 1;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: #e0d6f0;
+    font-size: 0.95rem;
+    padding: 12px 0;
+    width: 100%;
+}
+
+.form-input::placeholder {
+    color: #6a5a8a;
+}
+
+/* ── Password toggle ── */
+.toggle-password {
+    background: none;
+    border: none;
+    color: #8a7aaa;
+    font-size: 1.1rem;
+    cursor: pointer;
+    padding: 0;
+    line-height: 1;
+}
+
+.toggle-password:hover {
+    color: #c0b6d4;
+}
+
+/* ── Remember me / Forgot password ── */
+.form-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+    font-size: 0.85rem;
+}
+
+.remember-me {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: #c0b6d4;
+    cursor: pointer;
+}
+
+.remember-me input[type="checkbox"] {
+    accent-color: #2e7d32;
+    width: 16px;
+    height: 16px;
+}
+
+.forgot-password {
+    color: #c0b6d4;
+    cursor: pointer;
+}
+
+.forgot-password:hover {
+    color: #e0d6f0;
+}
+
+/* ── Submit button ── */
+.form-button {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #1b5e20, #2e7d32, #1b5e20);
+    color: #fff;
+    font-size: 1.05rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: opacity 0.2s;
+    margin-top: 4px;
+}
+
+.form-button:hover {
+    opacity: 0.88;
+}
+
+/* ── Footer link ── */
+.form-footer {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 0.9rem;
+    color: #c0b6d4;
+}
+
+.form-footer a {
+    color: #c8f7c5;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.form-footer a:hover {
+    text-decoration: underline;
+}

@@ -1,0 +1,130 @@
+.profile-page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(160deg, #1a0a2e 0%, #2d1250 40%, #16082a 100%);
+    padding: 20px;
+}
+
+.profile-branding {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.profile-logo {
+    font-family: "Georgia", "Times New Roman", serif;
+    font-style: italic;
+    font-size: 3rem;
+    color: #c8f7c5;
+    text-decoration: none;
+    transition: opacity 0.2s;
+}
+
+.profile-logo:hover {
+    opacity: 0.85;
+}
+
+.profile-tagline {
+    font-size: 1.2rem;
+    color: #d4cce8;
+    margin: 8px 0 2px;
+}
+
+.profile-subtitle {
+    font-size: 1rem;
+    color: #a89bc4;
+    font-style: italic;
+    margin: 0;
+}
+
+.profile-card {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 420px;
+    padding: 40px 36px;
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+}
+
+.profile-title {
+    font-family: "Georgia", "Times New Roman", serif;
+    font-style: italic;
+    font-size: 2rem;
+    color: #d4cce8;
+    text-align: center;
+    margin: 0 0 28px;
+}
+
+.profile-field {
+    margin-bottom: 20px;
+}
+
+.profile-label {
+    display: block;
+    font-size: 0.9rem;
+    color: #c0b6d4;
+    margin-bottom: 8px;
+}
+
+.profile-input {
+    width: 100%;
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 8px;
+    padding: 12px 14px;
+    color: #e0d6f0;
+    font-size: 0.95rem;
+    outline: none;
+    box-sizing: border-box;
+}
+
+.profile-input::placeholder {
+    color: #6a5a8a;
+}
+
+.profile-input-readonly {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.profile-save {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #1b5e20, #2e7d32, #1b5e20);
+    color: #fff;
+    font-size: 1.05rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: opacity 0.2s;
+    margin-top: 4px;
+}
+
+.profile-save:hover {
+    opacity: 0.88;
+}
+
+.profile-delete {
+    width: 100%;
+    padding: 14px;
+    margin-top: 16px;
+    border: 1px solid #c0392b;
+    border-radius: 8px;
+    background: transparent;
+    color: #e74c3c;
+    font-size: 1.05rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s;
+}
+
+.profile-delete:hover {
+    background: #c0392b;
+    color: #fff;
+}

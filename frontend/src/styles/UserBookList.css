@@ -1,0 +1,113 @@
+/* ── User books page ── */
+.user-books-page {
+    min-height: 100vh;
+    background: linear-gradient(160deg, #1a0a2e 0%, #2d1250 40%, #16082a 100%);
+    color: #e0d6f0;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    padding: 40px 60px;
+}
+
+.user-books-back {
+    display: inline-block;
+    color: #c8f7c5;
+    text-decoration: none;
+    font-size: 0.95rem;
+    font-weight: 600;
+    margin-bottom: 24px;
+    transition: opacity 0.2s;
+}
+
+.user-books-back:hover {
+    opacity: 0.75;
+}
+
+.user-books-title {
+    font-family: "Georgia", "Times New Roman", serif;
+    font-size: 2rem;
+    color: #c8f7c5;
+    margin: 0 0 28px;
+}
+
+.user-books-loading {
+    text-align: center;
+    color: #7a6a9a;
+    font-style: italic;
+    padding: 80px 0;
+}
+
+.user-books-empty {
+    color: #7a6a9a;
+    font-style: italic;
+    padding: 40px 0;
+}
+
+/* ── Book grid ── */
+.user-books-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.user-books-card {
+    width: 160px;
+    text-align: center;
+    text-decoration: none;
+    color: inherit;
+}
+
+.user-books-cover {
+    width: 160px;
+    height: 220px;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #3a1c6e, #6b3fa0);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+    box-sizing: border-box;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+    transition: transform 0.2s;
+}
+
+.user-books-cover:hover {
+    transform: scale(1.04);
+}
+
+.user-books-cover-title {
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: #e8e0f4;
+    text-align: center;
+    word-wrap: break-word;
+}
+
+.user-books-info {
+    margin-top: 8px;
+}
+
+.user-books-book-title {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #e0d6f0;
+    margin: 0 0 2px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.user-books-book-date {
+    font-size: 0.78rem;
+    color: #a89bc4;
+    margin: 0;
+}
+
+/* ── Responsive ── */
+@media (max-width: 768px) {
+    .user-books-page {
+        padding: 24px 20px;
+    }
+
+    .user-books-grid {
+        justify-content: center;
+    }
+}

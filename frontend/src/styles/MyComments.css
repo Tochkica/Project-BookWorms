@@ -1,0 +1,42 @@
+/* ── My Reviews page ── */
+.my-reviews-page {
+    min-height: 100vh;
+    background: linear-gradient(160deg, #1a0a2e 0%, #2d1250 40%, #16082a 100%);
+    color: #e0d6f0;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    padding: 40px 60px;
+}
+
+.my-reviews-back {
+    display: inline-block;
+    color: #c8f7c5;
+    text-decoration: none;
+    font-size: 0.95rem;
+    font-weight: 600;
+    margin-bottom: 24px;
+    transition: opacity 0.2s;
+}
+
+.my-reviews-back:hover {
+    opacity: 0.75;
+}
+
+.my-reviews-title {
+    font-family: "Georgia", "Times New Roman", serif;
+    font-size: 2rem;
+    color: #c8f7c5;
+    margin: 0 0 28px;
+}
+
+.my-reviews-empty {
+    color: #7a6a9a;
+    font-style: italic;
+    padding: 40px 0;
+}
+
+/* ── Responsive ── */
+@media (max-width: 768px) {
+    .my-reviews-page {
+        padding: 24px 20px;
+    }
+}
