@@ -49,7 +49,7 @@ function Form({ route, method }) {
 
                 <div className="form-group">
                     <label className="form-label">
-                        <span className="label-icon">&#9993;</span> Email
+                        <span className="label-icon">&#9993;</span> Username
                     </label>
                     <div className="input-wrapper">
                         <span className="input-icon">&#9993;</span>
@@ -58,7 +58,7 @@ function Form({ route, method }) {
                             type="text"
                             value={username}
                             onChange={(e) => setUsername(e.target.value)}
-                            placeholder="Email"
+                            placeholder="Username"
                         />
                     </div>
                 </div>
