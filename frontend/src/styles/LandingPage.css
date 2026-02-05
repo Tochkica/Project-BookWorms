@@ -4,7 +4,7 @@
     background: linear-gradient(160deg, #1a0a2e 0%, #2d1250 40%, #16082a 100%);
     color: #e0d6f0;
     font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
-    padding: 0 400px;
+    padding: 0 300px;
     margin: 0;
 }
 
@@ -21,7 +21,7 @@
 .header-content {
     text-align: center;
     flex: 1;
-    padding-left: 250px;
+    padding-left: 350px;
 }
 
 .logo {
